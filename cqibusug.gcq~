@@ -1,0 +1,608 @@
+﻿namespace ProjetBiat
+{
+    partial class Form1
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.panelTop = new System.Windows.Forms.Panel();
+            this.btnClose1 = new System.Windows.Forms.Button();
+            this.pictureBoxLogo = new System.Windows.Forms.PictureBox();
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.panelLeft = new System.Windows.Forms.Panel();
+            this.lblFileSection = new System.Windows.Forms.Label();
+            this.btnSelectExcel = new System.Windows.Forms.Button();
+            this.txtExcelPath = new System.Windows.Forms.TextBox();
+            this.btnMapColumns = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
+            this.btnViewLog = new System.Windows.Forms.Button();
+            this.panelCenter = new System.Windows.Forms.Panel();
+            this.lblPreviewSection = new System.Windows.Forms.Label();
+            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.panelRight = new System.Windows.Forms.Panel();
+            this.lblCompanySection = new System.Windows.Forms.Label();
+            this.cboCompanies = new System.Windows.Forms.ComboBox();
+            this.btnNewCompany = new System.Windows.Forms.Button();
+            this.btnSaveCompany = new System.Windows.Forms.Button();
+            this.btnDeleteCompany = new System.Windows.Forms.Button();
+            this.txtCategorie = new System.Windows.Forms.TextBox();
+            this.label7 = new System.Windows.Forms.Label();
+            this.txtMatriculeFiscal = new System.Windows.Forms.TextBox();
+            this.label6 = new System.Windows.Forms.Label();
+            this.txtRibSociete = new System.Windows.Forms.TextBox();
+            this.label5 = new System.Windows.Forms.Label();
+            this.txtActivite = new System.Windows.Forms.TextBox();
+            this.label4 = new System.Windows.Forms.Label();
+            this.txtAdresse = new System.Windows.Forms.TextBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.txtRaisonSociale = new System.Windows.Forms.TextBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.panelBottom = new System.Windows.Forms.Panel();
+            this.btnClear = new System.Windows.Forms.Button();
+            this.btnGenerateText = new System.Windows.Forms.Button();
+            this.lblStatus = new System.Windows.Forms.Label();
+            this.panelHeader = new System.Windows.Forms.Panel();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxLogo)).BeginInit();
+            this.panelLeft.SuspendLayout();
+            this.panelCenter.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            this.panelRight.SuspendLayout();
+            this.panelBottom.SuspendLayout();
+            this.panelHeader.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // panelTop
+            // 
+            this.panelTop.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(122)))), ((int)(((byte)(204)))));
+            this.panelTop.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panelTop.Location = new System.Drawing.Point(0, 0);
+            this.panelTop.Name = "panelTop";
+            this.panelTop.Size = new System.Drawing.Size(1200, 60);
+            this.panelTop.TabIndex = 0;
+            // 
+            // btnClose1
+            // 
+            this.btnClose1.BackColor = System.Drawing.Color.Red;
+            this.btnClose1.FlatAppearance.BorderSize = 0;
+            this.btnClose1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClose1.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.btnClose1.ForeColor = System.Drawing.Color.White;
+            this.btnClose1.Location = new System.Drawing.Point(1080, 10);
+            this.btnClose1.Name = "btnClose1";
+            this.btnClose1.Size = new System.Drawing.Size(100, 40);
+            this.btnClose1.TabIndex = 100;
+            this.btnClose1.Text = "Fermer";
+            this.btnClose1.UseVisualStyleBackColor = false;
+            this.btnClose1.Click += new System.EventHandler(this.btnClose1_Click);
+            // 
+            // pictureBoxLogo
+            // 
+            this.pictureBoxLogo.Image = global::ProjetBiat.Properties.Resources.Biat;
+            this.pictureBoxLogo.Location = new System.Drawing.Point(20, 8);
+            this.pictureBoxLogo.Name = "pictureBoxLogo";
+            this.pictureBoxLogo.Size = new System.Drawing.Size(40, 40);
+            this.pictureBoxLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxLogo.TabIndex = 1;
+            this.pictureBoxLogo.TabStop = false;
+            // 
+            // lblTitle
+            // 
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.ForeColor = System.Drawing.Color.Black;
+            this.lblTitle.Location = new System.Drawing.Point(66, 10);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(481, 37);
+            this.lblTitle.TabIndex = 0;
+            this.lblTitle.Text = "Virement en masse ou multiple BIAT";
+            this.lblTitle.Click += new System.EventHandler(this.lblTitle_Click);
+            // 
+            // panelLeft
+            // 
+            this.panelLeft.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
+            this.panelLeft.Controls.Add(this.lblFileSection);
+            this.panelLeft.Controls.Add(this.btnSelectExcel);
+            this.panelLeft.Controls.Add(this.txtExcelPath);
+            this.panelLeft.Controls.Add(this.btnMapColumns);
+            this.panelLeft.Controls.Add(this.label1);
+            this.panelLeft.Controls.Add(this.btnViewLog);
+            this.panelLeft.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panelLeft.Location = new System.Drawing.Point(0, 60);
+            this.panelLeft.Name = "panelLeft";
+            this.panelLeft.Size = new System.Drawing.Size(300, 540);
+            this.panelLeft.TabIndex = 1;
+            // 
+            // lblFileSection
+            // 
+            this.lblFileSection.AutoSize = true;
+            this.lblFileSection.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblFileSection.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.lblFileSection.Location = new System.Drawing.Point(20, 20);
+            this.lblFileSection.Name = "lblFileSection";
+            this.lblFileSection.Size = new System.Drawing.Size(130, 28);
+            this.lblFileSection.TabIndex = 3;
+            this.lblFileSection.Text = "Fichier Excel";
+            // 
+            // btnSelectExcel
+            // 
+            this.btnSelectExcel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(122)))), ((int)(((byte)(204)))));
+            this.btnSelectExcel.FlatAppearance.BorderSize = 0;
+            this.btnSelectExcel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSelectExcel.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnSelectExcel.ForeColor = System.Drawing.Color.White;
+            this.btnSelectExcel.Location = new System.Drawing.Point(20, 150);
+            this.btnSelectExcel.Name = "btnSelectExcel";
+            this.btnSelectExcel.Size = new System.Drawing.Size(181, 27);
+            this.btnSelectExcel.TabIndex = 2;
+            this.btnSelectExcel.Text = "Parcourir";
+            this.btnSelectExcel.UseVisualStyleBackColor = false;
+            this.btnSelectExcel.Click += new System.EventHandler(this.btnSelectExcel_Click);
+            // 
+            // txtExcelPath
+            // 
+            this.txtExcelPath.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtExcelPath.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtExcelPath.Location = new System.Drawing.Point(20, 120);
+            this.txtExcelPath.Name = "txtExcelPath";
+            this.txtExcelPath.ReadOnly = true;
+            this.txtExcelPath.Size = new System.Drawing.Size(260, 27);
+            this.txtExcelPath.TabIndex = 1;
+            // 
+            // btnMapColumns
+            // 
+            this.btnMapColumns.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(122)))), ((int)(((byte)(204)))));
+            this.btnMapColumns.FlatAppearance.BorderSize = 0;
+            this.btnMapColumns.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnMapColumns.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.btnMapColumns.ForeColor = System.Drawing.Color.White;
+            this.btnMapColumns.Location = new System.Drawing.Point(24, 200);
+            this.btnMapColumns.Name = "btnMapColumns";
+            this.btnMapColumns.Size = new System.Drawing.Size(181, 32);
+            this.btnMapColumns.TabIndex = 4;
+            this.btnMapColumns.Text = "Mapper les colonnes";
+            this.btnMapColumns.UseVisualStyleBackColor = false;
+            this.btnMapColumns.Click += new System.EventHandler(this.btnMapColumns_Click);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label1.Location = new System.Drawing.Point(20, 100);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(128, 20);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "Chemin du fichier:";
+            // 
+            // btnViewLog
+            // 
+            this.btnViewLog.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(122)))), ((int)(((byte)(204)))));
+            this.btnViewLog.FlatAppearance.BorderSize = 0;
+            this.btnViewLog.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnViewLog.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnViewLog.ForeColor = System.Drawing.Color.White;
+            this.btnViewLog.Location = new System.Drawing.Point(25, 480);
+            this.btnViewLog.Name = "btnViewLog";
+            this.btnViewLog.Size = new System.Drawing.Size(142, 28);
+            this.btnViewLog.TabIndex = 5;
+            this.btnViewLog.Text = "Voir log";
+            this.btnViewLog.UseVisualStyleBackColor = false;
+            this.btnViewLog.Click += new System.EventHandler(this.btnViewLog_Click);
+            // 
+            // panelCenter
+            // 
+            this.panelCenter.BackColor = System.Drawing.Color.White;
+            this.panelCenter.Controls.Add(this.lblPreviewSection);
+            this.panelCenter.Controls.Add(this.dataGridView1);
+            this.panelCenter.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panelCenter.Location = new System.Drawing.Point(300, 60);
+            this.panelCenter.Name = "panelCenter";
+            this.panelCenter.Size = new System.Drawing.Size(900, 540);
+            this.panelCenter.TabIndex = 2;
+            // 
+            // lblPreviewSection
+            // 
+            this.lblPreviewSection.AutoSize = true;
+            this.lblPreviewSection.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblPreviewSection.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.lblPreviewSection.Location = new System.Drawing.Point(20, 20);
+            this.lblPreviewSection.Name = "lblPreviewSection";
+            this.lblPreviewSection.Size = new System.Drawing.Size(202, 28);
+            this.lblPreviewSection.TabIndex = 1;
+            this.lblPreviewSection.Text = "Aperçu des données";
+            // 
+            // dataGridView1
+            // 
+            this.dataGridView1.AllowUserToAddRows = false;
+            this.dataGridView1.AllowUserToDeleteRows = false;
+            this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
+            this.dataGridView1.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridView1.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.dataGridView1.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.dataGridView1.Location = new System.Drawing.Point(20, 50);
+            this.dataGridView1.Name = "dataGridView1";
+            this.dataGridView1.ReadOnly = true;
+            this.dataGridView1.RowHeadersWidth = 51;
+            this.dataGridView1.Size = new System.Drawing.Size(560, 410);
+            this.dataGridView1.TabIndex = 0;
+            // 
+            // panelRight
+            // 
+            this.panelRight.BackColor = System.Drawing.Color.White;
+            this.panelRight.Controls.Add(this.lblCompanySection);
+            this.panelRight.Controls.Add(this.cboCompanies);
+            this.panelRight.Controls.Add(this.btnNewCompany);
+            this.panelRight.Controls.Add(this.btnSaveCompany);
+            this.panelRight.Controls.Add(this.btnDeleteCompany);
+            this.panelRight.Controls.Add(this.txtCategorie);
+            this.panelRight.Controls.Add(this.label7);
+            this.panelRight.Controls.Add(this.txtMatriculeFiscal);
+            this.panelRight.Controls.Add(this.label6);
+            this.panelRight.Controls.Add(this.txtRibSociete);
+            this.panelRight.Controls.Add(this.label5);
+            this.panelRight.Controls.Add(this.txtActivite);
+            this.panelRight.Controls.Add(this.label4);
+            this.panelRight.Controls.Add(this.txtAdresse);
+            this.panelRight.Controls.Add(this.label3);
+            this.panelRight.Controls.Add(this.txtRaisonSociale);
+            this.panelRight.Controls.Add(this.label2);
+            this.panelRight.Dock = System.Windows.Forms.DockStyle.Right;
+            this.panelRight.Location = new System.Drawing.Point(900, 60);
+            this.panelRight.Name = "panelRight";
+            this.panelRight.Size = new System.Drawing.Size(300, 540);
+            this.panelRight.TabIndex = 3;
+            // 
+            // lblCompanySection
+            // 
+            this.lblCompanySection.AutoSize = true;
+            this.lblCompanySection.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+            this.lblCompanySection.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.lblCompanySection.Location = new System.Drawing.Point(20, 20);
+            this.lblCompanySection.Name = "lblCompanySection";
+            this.lblCompanySection.Size = new System.Drawing.Size(81, 28);
+            this.lblCompanySection.TabIndex = 12;
+            this.lblCompanySection.Text = "Société";
+            // 
+            // cboCompanies
+            // 
+            this.cboCompanies.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboCompanies.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.cboCompanies.FormattingEnabled = true;
+            this.cboCompanies.Location = new System.Drawing.Point(20, 50);
+            this.cboCompanies.Name = "cboCompanies";
+            this.cboCompanies.Size = new System.Drawing.Size(200, 28);
+            this.cboCompanies.TabIndex = 13;
+            this.cboCompanies.SelectedIndexChanged += new System.EventHandler(this.cboCompanies_SelectedIndexChanged);
+            // 
+            // btnNewCompany
+            // 
+            this.btnNewCompany.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(122)))), ((int)(((byte)(204)))));
+            this.btnNewCompany.FlatAppearance.BorderSize = 0;
+            this.btnNewCompany.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNewCompany.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.btnNewCompany.ForeColor = System.Drawing.Color.White;
+            this.btnNewCompany.Location = new System.Drawing.Point(230, 50);
+            this.btnNewCompany.Name = "btnNewCompany";
+            this.btnNewCompany.Size = new System.Drawing.Size(50, 23);
+            this.btnNewCompany.TabIndex = 14;
+            this.btnNewCompany.Text = "+";
+            this.btnNewCompany.UseVisualStyleBackColor = false;
+            this.btnNewCompany.Click += new System.EventHandler(this.btnNewCompany_Click);
+            // 
+            // btnSaveCompany
+            // 
+            this.btnSaveCompany.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(167)))), ((int)(((byte)(69)))));
+            this.btnSaveCompany.FlatAppearance.BorderSize = 0;
+            this.btnSaveCompany.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSaveCompany.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.btnSaveCompany.ForeColor = System.Drawing.Color.White;
+            this.btnSaveCompany.Location = new System.Drawing.Point(20, 420);
+            this.btnSaveCompany.Name = "btnSaveCompany";
+            this.btnSaveCompany.Size = new System.Drawing.Size(120, 30);
+            this.btnSaveCompany.TabIndex = 15;
+            this.btnSaveCompany.Text = "Sauvegarder";
+            this.btnSaveCompany.UseVisualStyleBackColor = false;
+            this.btnSaveCompany.Click += new System.EventHandler(this.btnSaveCompany_Click);
+            // 
+            // btnDeleteCompany
+            // 
+            this.btnDeleteCompany.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(53)))), ((int)(((byte)(69)))));
+            this.btnDeleteCompany.FlatAppearance.BorderSize = 0;
+            this.btnDeleteCompany.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDeleteCompany.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold);
+            this.btnDeleteCompany.ForeColor = System.Drawing.Color.White;
+            this.btnDeleteCompany.Location = new System.Drawing.Point(160, 420);
+            this.btnDeleteCompany.Name = "btnDeleteCompany";
+            this.btnDeleteCompany.Size = new System.Drawing.Size(120, 30);
+            this.btnDeleteCompany.TabIndex = 16;
+            this.btnDeleteCompany.Text = "Supprimer";
+            this.btnDeleteCompany.UseVisualStyleBackColor = false;
+            this.btnDeleteCompany.Click += new System.EventHandler(this.btnDeleteCompany_Click);
+            // 
+            // txtCategorie
+            // 
+            this.txtCategorie.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtCategorie.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtCategorie.Location = new System.Drawing.Point(20, 380);
+            this.txtCategorie.Name = "txtCategorie";
+            this.txtCategorie.Size = new System.Drawing.Size(260, 27);
+            this.txtCategorie.TabIndex = 11;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label7.Location = new System.Drawing.Point(20, 360);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(77, 20);
+            this.label7.TabIndex = 10;
+            this.label7.Text = "Catégorie:";
+            // 
+            // txtMatriculeFiscal
+            // 
+            this.txtMatriculeFiscal.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtMatriculeFiscal.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtMatriculeFiscal.Location = new System.Drawing.Point(20, 320);
+            this.txtMatriculeFiscal.Name = "txtMatriculeFiscal";
+            this.txtMatriculeFiscal.Size = new System.Drawing.Size(260, 27);
+            this.txtMatriculeFiscal.TabIndex = 9;
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label6.Location = new System.Drawing.Point(20, 300);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(114, 20);
+            this.label6.TabIndex = 8;
+            this.label6.Text = "Matricule Fiscal:";
+            // 
+            // txtRibSociete
+            // 
+            this.txtRibSociete.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtRibSociete.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtRibSociete.Location = new System.Drawing.Point(20, 260);
+            this.txtRibSociete.Name = "txtRibSociete";
+            this.txtRibSociete.Size = new System.Drawing.Size(260, 27);
+            this.txtRibSociete.TabIndex = 7;
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label5.Location = new System.Drawing.Point(20, 240);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(87, 20);
+            this.label5.TabIndex = 6;
+            this.label5.Text = "RIB Société:";
+            // 
+            // txtActivite
+            // 
+            this.txtActivite.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtActivite.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtActivite.Location = new System.Drawing.Point(20, 200);
+            this.txtActivite.Name = "txtActivite";
+            this.txtActivite.Size = new System.Drawing.Size(260, 27);
+            this.txtActivite.TabIndex = 5;
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label4.Location = new System.Drawing.Point(20, 180);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(62, 20);
+            this.label4.TabIndex = 4;
+            this.label4.Text = "Activité:";
+            // 
+            // txtAdresse
+            // 
+            this.txtAdresse.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtAdresse.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtAdresse.Location = new System.Drawing.Point(20, 150);
+            this.txtAdresse.Name = "txtAdresse";
+            this.txtAdresse.Size = new System.Drawing.Size(260, 27);
+            this.txtAdresse.TabIndex = 3;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label3.Location = new System.Drawing.Point(16, 127);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(64, 20);
+            this.label3.TabIndex = 2;
+            this.label3.Text = "Adresse:";
+            // 
+            // txtRaisonSociale
+            // 
+            this.txtRaisonSociale.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtRaisonSociale.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtRaisonSociale.Location = new System.Drawing.Point(20, 100);
+            this.txtRaisonSociale.Name = "txtRaisonSociale";
+            this.txtRaisonSociale.Size = new System.Drawing.Size(260, 27);
+            this.txtRaisonSociale.TabIndex = 1;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label2.Location = new System.Drawing.Point(20, 80);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(108, 20);
+            this.label2.TabIndex = 0;
+            this.label2.Text = "Raison Sociale:";
+            // 
+            // panelBottom
+            // 
+            this.panelBottom.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(248)))), ((int)(((byte)(248)))));
+            this.panelBottom.Controls.Add(this.btnClear);
+            this.panelBottom.Controls.Add(this.btnGenerateText);
+            this.panelBottom.Controls.Add(this.lblStatus);
+            this.panelBottom.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.panelBottom.Location = new System.Drawing.Point(300, 540);
+            this.panelBottom.Name = "panelBottom";
+            this.panelBottom.Size = new System.Drawing.Size(600, 60);
+            this.panelBottom.TabIndex = 4;
+            // 
+            // btnClear
+            // 
+            this.btnClear.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(53)))), ((int)(((byte)(69)))));
+            this.btnClear.FlatAppearance.BorderSize = 0;
+            this.btnClear.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClear.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnClear.ForeColor = System.Drawing.Color.White;
+            this.btnClear.Location = new System.Drawing.Point(500, 15);
+            this.btnClear.Name = "btnClear";
+            this.btnClear.Size = new System.Drawing.Size(80, 30);
+            this.btnClear.TabIndex = 2;
+            this.btnClear.Text = "Effacer";
+            this.btnClear.UseVisualStyleBackColor = false;
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
+            // 
+            // btnGenerateText
+            // 
+            this.btnGenerateText.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(122)))), ((int)(((byte)(204)))));
+            this.btnGenerateText.FlatAppearance.BorderSize = 0;
+            this.btnGenerateText.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnGenerateText.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            this.btnGenerateText.ForeColor = System.Drawing.Color.White;
+            this.btnGenerateText.Location = new System.Drawing.Point(20, 15);
+            this.btnGenerateText.Name = "btnGenerateText";
+            this.btnGenerateText.Size = new System.Drawing.Size(120, 30);
+            this.btnGenerateText.TabIndex = 1;
+            this.btnGenerateText.Text = "Générer";
+            this.btnGenerateText.UseVisualStyleBackColor = false;
+            this.btnGenerateText.Click += new System.EventHandler(this.btnGenerateText_Click);
+            // 
+            // lblStatus
+            // 
+            this.lblStatus.AutoSize = true;
+            this.lblStatus.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblStatus.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.lblStatus.Location = new System.Drawing.Point(160, 22);
+            this.lblStatus.Name = "lblStatus";
+            this.lblStatus.Size = new System.Drawing.Size(35, 20);
+            this.lblStatus.TabIndex = 0;
+            this.lblStatus.Text = "Prêt";
+            // 
+            // panelHeader
+            // 
+            this.panelHeader.BackColor = System.Drawing.Color.White;
+            this.panelHeader.Controls.Add(this.pictureBoxLogo);
+            this.panelHeader.Controls.Add(this.lblTitle);
+            this.panelHeader.Controls.Add(this.btnClose1);
+            this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panelHeader.Location = new System.Drawing.Point(300, 60);
+            this.panelHeader.Name = "panelHeader";
+            this.panelHeader.Size = new System.Drawing.Size(600, 60);
+            this.panelHeader.TabIndex = 100;
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 19F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.White;
+            this.ClientSize = new System.Drawing.Size(1200, 600);
+            this.Controls.Add(this.panelHeader);
+            this.Controls.Add(this.panelBottom);
+            this.Controls.Add(this.panelRight);
+            this.Controls.Add(this.panelCenter);
+            this.Controls.Add(this.panelLeft);
+            this.Controls.Add(this.panelTop);
+            this.Font = new System.Drawing.Font("Segoe UI", 8.25F);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.MinimumSize = new System.Drawing.Size(1000, 500);
+            this.Name = "Form1";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Virement en masse ou multiple BIAT";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxLogo)).EndInit();
+            this.panelLeft.ResumeLayout(false);
+            this.panelLeft.PerformLayout();
+            this.panelCenter.ResumeLayout(false);
+            this.panelCenter.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            this.panelRight.ResumeLayout(false);
+            this.panelRight.PerformLayout();
+            this.panelBottom.ResumeLayout(false);
+            this.panelBottom.PerformLayout();
+            this.panelHeader.ResumeLayout(false);
+            this.panelHeader.PerformLayout();
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Panel panelTop;
+        private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.Panel panelLeft;
+        private System.Windows.Forms.Label lblFileSection;
+        private System.Windows.Forms.Button btnSelectExcel;
+        private System.Windows.Forms.TextBox txtExcelPath;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Panel panelCenter;
+        private System.Windows.Forms.Label lblPreviewSection;
+        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.Panel panelRight;
+        private System.Windows.Forms.Label lblCompanySection;
+        private System.Windows.Forms.ComboBox cboCompanies;
+        private System.Windows.Forms.Button btnNewCompany;
+        private System.Windows.Forms.Button btnSaveCompany;
+        private System.Windows.Forms.Button btnDeleteCompany;
+        private System.Windows.Forms.TextBox txtCategorie;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.TextBox txtMatriculeFiscal;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.TextBox txtRibSociete;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.TextBox txtActivite;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.TextBox txtAdresse;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.TextBox txtRaisonSociale;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Panel panelBottom;
+        private System.Windows.Forms.Button btnClear;
+        private System.Windows.Forms.Button btnGenerateText;
+        private System.Windows.Forms.Label lblStatus;
+        private System.Windows.Forms.PictureBox pictureBoxLogo;
+        private System.Windows.Forms.Button btnMapColumns;
+        private System.Windows.Forms.Button btnViewLog;
+        private System.Windows.Forms.Button btnClose;
+        private System.Windows.Forms.Button btnClose1;
+        private System.Windows.Forms.Panel panelHeader;
+    }
+}
+
